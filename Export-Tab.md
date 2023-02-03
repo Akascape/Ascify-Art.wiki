@@ -1,0 +1,13 @@
+After getting the desired result, you can export the file and save it.
+
+You can name the file anything and can also choose the directory.
+
+Then just click the `Save` option and it will save the file.
+
+
+![Screenshot 2023-02-03](https://user-images.githubusercontent.com/89206401/216630069-c1acc787-7e2f-48ee-b988-97d1fc4a20e0.jpg)
+
+When Image sequence is exported, the exported name will be the folder name.
+The progress will be shown below the save button, you can cancel the process anytime with the `x` button.
+
+![Screenshot 2023-02-03](https://user-images.githubusercontent.com/89206401/216631074-95cdfbb6-18c6-448f-b1d7-4f581721c9bb.jpg)
