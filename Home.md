@@ -1,4 +1,4 @@
-Welcome to the **Ascify-Art wiki!**
+## Welcome to the **Ascify-Art wiki!**
 
 **Ascify-Art** is a python-based application which can convert any image to text-based art.
 
@@ -9,4 +9,5 @@ The UI looks something like this:
 There are 2 versions of Asify-Art available, the basic version can do almost all the thing and is absolutely free to download. 
 The full version is paid which contains some other features like the color tab and ability to add custom font files.
 There is no special difference between the two versions. 
-**If you want to support the development, then buy the paid version.**
+
+## **If you want to support the development, then buy the paid version.**
