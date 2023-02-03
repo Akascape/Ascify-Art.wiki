@@ -1,8 +1,8 @@
 After getting the desired result, you can export the file and save it.
 
-You can name the file anything and can also choose the directory.
+You can name the file anything and can also choose the export directory.
 
-Then just click the `Save` option and it will save the file.
+Just have to click the `Save` button and it will save the file.
 
 
 ![Screenshot 2023-02-03](https://user-images.githubusercontent.com/89206401/216630069-c1acc787-7e2f-48ee-b988-97d1fc4a20e0.jpg)
