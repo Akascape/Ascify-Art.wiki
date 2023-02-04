@@ -10,6 +10,6 @@ There are **two versions** of Asify-Art available, the **basic version** can do 
 The **full version** is **paid** which contains some more features like the color tab and ability to add custom font files.
 There is no special difference between the two versions.
 
-**FULL VERSION IS COMING SOON!**
+**FULL VERSION IS AVAILABLE HERE: https://akascape.gumroad.com/l/ascify-art**
 
 ## **If you want to support the development, then buy the paid version.**
