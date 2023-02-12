@@ -1,6 +1,4 @@
-This tab is only available in the **full version.**
-
-It contains some adjustable parameters like:
+This tab contains some adjustable parameters like:
 - **Character size:** Adjust size of individual characters
 - **Scale factor:** Overall scale factor
 - **Scale width:** separation width between the characters
