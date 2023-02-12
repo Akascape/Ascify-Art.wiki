@@ -3,6 +3,7 @@ It contains **RGB space, saturation and brightness slider and also background co
 
 - **Automatic colors:** Adjust the colors automatically based on the reference image
 - **RGB Space:** Control the red, green and blue channels of the output
+- **Background**: Change the overall background color of the output
 - **Saturation:** Control the color amount in the output
 - **Brightness:** Control the brightness of the characters
 
