@@ -10,3 +10,5 @@ When image sequence is exported, the `Export As` will be the folder name.
 The progress will be shown below the save button, you can cancel the process anytime with the `x` button.
 
 ![Screenshot 2023-02-03](https://user-images.githubusercontent.com/89206401/216631074-95cdfbb6-18c6-448f-b1d7-4f581721c9bb.jpg)
+
+Tip: right click on the image and select "copy ascii text" to copy the output in text format.
